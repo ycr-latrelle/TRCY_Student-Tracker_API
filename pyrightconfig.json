@@ -1,0 +1,8 @@
+{
+  "pythonVersion": "3.11",
+  "include": ["."],
+  "extraPaths": ["."],
+  "reportMissingImports": false,
+  "reportMissingModuleSource": false,
+  "reportMissingTypeStubs": false
+}
